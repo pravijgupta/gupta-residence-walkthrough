@@ -1,0 +1,63 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+<meta name="theme-color" content="#2b1b12" />
+<meta name="mobile-web-app-capable" content="yes" />
+<meta name="apple-mobile-web-app-capable" content="yes" />
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent" />
+<meta name="apple-mobile-web-app-title" content="Gupta Residence" />
+<meta name="robots" content="noindex, nofollow" />
+<title>Gupta Residence walkthrough</title>
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><path d='M3 14 16 4l13 10v14H3z' fill='%23a9502c'/><path d='M13 18h6v10h-6z' fill='%23f1e8dd'/></svg>" />
+  <script type="module" crossorigin src="./assets/index-BjBh7g5X.js"></script>
+  <link rel="stylesheet" crossorigin href="./assets/index-DnmMBQgh.css">
+</head>
+<body>
+<canvas id="view" tabindex="0" aria-label="3D view of the house"></canvas>
+<div id="reticle" aria-hidden="true"></div>
+
+<div id="hud" hidden>
+  <div id="place" role="status" aria-live="polite"><span id="place-floor"></span><strong id="place-room"></strong></div>
+  <div id="daynight" role="group" aria-label="Time of day">
+    <button type="button" data-night="0" aria-pressed="true"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4.4"/><path d="M12 2.5v3M12 18.5v3M2.5 12h3M18.5 12h3M5.3 5.3l2.1 2.1M16.6 16.6l2.1 2.1M18.7 5.3l-2.1 2.1M7.4 16.6l-2.1 2.1"/></svg><span>Day</span></button>
+    <button type="button" data-night="1" aria-pressed="false"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20 14.2A8.4 8.4 0 0 1 9.8 4a8.4 8.4 0 1 0 10.2 10.2Z"/></svg><span>Night</span></button>
+  </div>
+  <button id="menu" type="button" aria-expanded="false" aria-controls="panel" aria-label="Floors and settings"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3.5 20.5 8 12 12.5 3.5 8ZM3.5 12 12 16.5 20.5 12M3.5 16 12 20.5 20.5 16"/></svg></button>
+  <div id="panel">
+    <nav id="floors" aria-label="Go to floor"></nav>
+    <div id="tools">
+      <button id="fx" type="button"><span>Effects: <span id="fx-state">full</span></span> <kbd>G</kbd></button>
+      <button id="reset" type="button"><span>Reset position</span> <kbd>R</kbd></button>
+    </div>
+  </div>
+  <p id="hint" role="status"></p>
+  <div id="stick" aria-hidden="true"><i></i></div>
+</div>
+
+<div id="start">
+  <div class="panel">
+    <h1>Gupta Residence</h1>
+    <p class="sub">Samakhusi, Kathmandu</p>
+    <div id="loading"><div id="bar"><i></i></div><p id="status" role="status">Loading the house</p><button id="retry" type="button" hidden>Try again</button></div>
+    <button id="enter" type="button" hidden>Start walking</button>
+    <dl class="for-touch">
+      <div><dt>Left thumb</dt><dd>Walk. Push further to go faster</dd></div>
+      <div><dt>Right thumb</dt><dd>Drag to look around</dd></div>
+      <div><dt><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3.5 20.5 8 12 12.5 3.5 8ZM3.5 12 12 16.5 20.5 12M3.5 16 12 20.5 20.5 16"/></svg></dt><dd>Jump to a floor, or start over</dd></div>
+    </dl>
+    <dl class="for-keys">
+      <div><dt><kbd>W</kbd><kbd>A</kbd><kbd>S</kbd><kbd>D</kbd> or arrows</dt><dd>Walk</dd></div>
+      <div><dt>Mouse</dt><dd>Look around</dd></div>
+      <div><dt><kbd>Shift</kbd></dt><dd>Walk faster</dd></div>
+      <div><dt><kbd>1</kbd> to <kbd>5</kbd></dt><dd>Jump to a floor</dd></div>
+      <div><dt><kbd>N</kbd></dt><dd>Day or night</dd></div>
+      <div><dt><kbd>G</kbd></dt><dd>Full or light effects</dd></div>
+      <div><dt><kbd>R</kbd></dt><dd>Reset position</dd></div>
+      <div><dt><kbd>Esc</kbd></dt><dd>Free the mouse for the menu</dd></div>
+    </dl>
+  </div>
+</div>
+</body>
+</html>
